@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Mishi 🎂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="fireworks"></div>
+
+  <!-- PAGE 1 -->
+  <section class="page active" id="page1">
+    <div class="card">
+      <div class="cake">🎂</div>
+      <p class="small">A little birthday surprise for you...</p>
+      <h1>Happy Birthday, Mishi! 💗</h1>
+      <p class="main-text">
+        Wishing you the happiest 20th birthday! ✨<br>
+        May your new year be full of smiles, peace, beautiful memories
+        and lots of reasons to be happy. 🌷
+      </p>
+
+      <div class="buttons">
+        <button onclick="showGiftMessage()">Thank you Imad 💕</button>
+        <button onclick="showGiftMessage()">I like your gift 🎁</button>
+      </div>
+
+      <p id="giftMessage" class="hidden message">
+        Hehe, I'm glad you liked it! 🥹💗<br>
+        But wait... there's another little surprise for you.
+      </p>
+
+      <button id="next1" class="next hidden" onclick="goToPage(2)">Next →</button>
+    </div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section class="page" id="page2">
+    <div class="hearts"></div>
+    <div class="card second-card">
+      <div class="floating-heart">💗</div>
+      <h2>For the Birthday Girl ✨</h2>
+      <p class="main-text">
+        20 looks like a beautiful chapter already. 🌸<br><br>
+        I hope you always keep that cute smile,
+        surround yourself with good people,
+        and collect memories that make you smile years later.
+        <br><br>
+        And honestly... I'm really happy that our friendship exists. 🫶
+      </p>
+      <p class="quote">“Some people simply make ordinary days feel a little more special.”</p>
+      <button class="next" onclick="goToPage(3)">One Last Thing →</button>
+    </div>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section class="page" id="page3">
+    <div class="card">
+      <div class="sparkle">✨</div>
+      <h2>One little question...</h2>
+      <p class="main-text">
+        Since you're officially 20 now... 😌<br>
+        can I have the honour of being your best friend?
+      </p>
+
+      <h1 class="question">Will you be my best friend? 🫶</h1>
+
+      <div class="choice-area" id="choiceArea">
+        <button id="yesBtn" class="yes" onclick="yesClicked()">Yes 💗</button>
+        <button id="noBtn" class="no" onclick="moveNoButton()">No 🙈</button>
+      </div>
+
+      <p id="finalMessage" class="hidden final-message">
+        YAYYY! 🥹💗<br>
+        Best-friend status unlocked! 🔓✨<br><br>
+        Happy 20th Birthday, Mishi! 🎂🌷
+      </p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
